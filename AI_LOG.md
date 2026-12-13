@@ -9,7 +9,7 @@ Data w postaci `RRRR-MM-DD`. W kolumnie „wynik” wpisz `OK` albo `błąd`.
 | Data | Ćwiczenie | Narzędzie | Czego zapytałem (prompt) | Skrót odpowiedzi | Jak sprawdziłem | Wynik |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-01-01 | 1 | (przykład — usuń ten wiersz) | Zamień liczbę 13 na zapis dwójkowy, samymi znakami 0 i 1 | 1101 | Policzyłem ręcznie: 13 = 8 + 4 + 1, czyli 1101 | OK |
-| | | | | | | |
+|2026-12-13 |1 |wygeneruj mi konwerter na system binarny i hex |napisz skrypt który masz zawarty w 1 screenie, do zadania ze screena 2(podałem screen zadań i kawałek kodu index.html |Gotowy fragment kodu do wklejenia w sekcji /* ========== TU EDYTUJESZ ========== */ w pliku index.html |oliczyłem ręcznie 25 = 16 + 8 + 1, czyli 11001  |OK|
 
 ## Czego tu nie wpisuj
 
