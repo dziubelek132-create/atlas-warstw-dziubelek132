@@ -12,9 +12,9 @@ Programowanie nie jest wymagane. Pracujesz w przeglądarce, w serwisie GitHub. T
 
 ## Mój atlas
 
-- Pseudonim:
-- Adres strony GitHub Pages:
-- Repozytorium: adres z paska przeglądarki
+- dziubelek132:
+- Adres strony GitHub Pages:https://github.com/dziubelek132-create/-atlas-warstw-dziubelek132
+- Repozytorium: https://dziubelek132-create.github.io/-atlas-warstw-dziubelek132/
 
 Pseudonim zamiast imienia i nazwiska jest dozwolony. Nazwa konta GitHub i tak będzie widoczna przy commitach — w treści plików nie dopisuj numeru albumu, e-maila ani adresu.
 
