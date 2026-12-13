@@ -27,6 +27,30 @@
         </div>
         <p id="pojedynczy" aria-live="polite"></p>
       </form>
+      <h2>Konwerter: binarny na dziesiętny</h2>
+    <input type="text" id="bityInput" placeholder="Wpisz liczbę binarną (np. 1101)">
+    <button onclick="przelicz()">Konwertuj</button>
+    <p id="wynik"></p>
+
+    <script>
+        function zBitowNaLiczbe(bity) {
+            return parseInt(bity, 2);
+        }
+
+        function przelicz() {
+            const tekst = document.getElementById("bityInput").value.trim();
+            const wynikEl = document.getElementById("wynik");
+
+            // Sprawdzenie, czy wpisano wyłącznie zera i jedynki
+            if (!/^[01]+$/.test(tekst)) {
+                wynikEl.textContent = "Wpisz poprawną liczbę binarną (tylko znaki 0 i 1).";
+                return;
+            }
+
+            const wynik = zBitowNaLiczbe(tekst);
+            wynikEl.textContent = `Liczba dziesiętna: ${wynik}`;
+        }
+    </script>
 
       <h2>Klucz przykładów</h2>
       <div id="klucz"></div>
